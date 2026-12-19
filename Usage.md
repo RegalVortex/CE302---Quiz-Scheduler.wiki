@@ -74,13 +74,13 @@ The rules every schedule follows:
 
 If a schedule already existed before a failed attempt, it is kept and stays visible in the Results tab.
 
-## 4. Read the schedule
-
-![Results tab](images/results-student.png)
-
 When the schedule is ready, the Exam Period tab shows "Schedule generated for D days × S slots."
 
 ![Schedule generated](images/exam-period-tab.png)
+
+## 4. Read the schedule
+
+![Results tab](images/results-student.png)
 
 Open the **Results** tab and choose one of the four views. Rows are sorted by day and then by slot, and the table changes as soon as you pick another item.
 
