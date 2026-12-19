@@ -37,6 +37,7 @@ The application was developed by Team 4 (Section 2) for the SE302 Principles of 
 
 - [Usage](Usage)
 - [Error Messages](Error-Messages)
+- [Differences from the Design Document](Differences-from-the-Design)
 
 ## Team
 

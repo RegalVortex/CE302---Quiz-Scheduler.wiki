@@ -38,6 +38,8 @@ A student who is in the student file but takes no course is not an issue.
 
 ## Exam period and generation
 
+![Dates and Times dialog with an invalid start time](images/dates-times-error.png)
+
 | Message | What to do |
 |---|---|
 | Number of days must be a whole number of at least 1. | Enter a number such as 10 in Days. |

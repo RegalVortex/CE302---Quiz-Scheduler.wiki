@@ -50,13 +50,15 @@ Open the **Exam Period** tab and enter:
 
 Both must be whole numbers of at least 1. A value is applied when you press Enter or leave the field.
 
-**Dates and start times (optional).** Click **Dates and Times...** to give each day a date and each slot a start time (HH:MM). Dates must increase from day to day (gaps such as weekends are allowed) and start times must increase from slot to slot. Any cell can stay empty; then that day or slot is shown by number.
+**Dates and start times (optional).** Click **Dates and Times...** to give each day a date and each slot a start time (HH:MM). Dates must increase from day to day (gaps such as weekends are allowed) and start times must increase from slot to slot. Any cell can stay empty; then that day or slot is shown by number. Press **OK** to save the values; **Cancel** or Esc closes the dialog without changes. The same dialog can be opened from **Schedule → Dates and Times...**. Changing the dates or start times discards the current schedule, so generate again afterwards.
+
+![Dates and Times dialog](images/dates-times.png)
 
 ## 3. Generate the schedule
 
 Click **Generate**. The button is enabled only when the classroom file and the attendance lists are imported, there are no consistency issues and the exam period is valid. If it is disabled, hold the mouse over it to see why.
 
-While the schedule is being generated, the status bar shows "Generating..." and the import buttons and period fields are locked. With the sample data a schedule is found in less than a second. If no schedule is found within 9 seconds, the search stops.
+While the schedule is being generated, the status bar shows "Generating...", and everything that changes the data or the exam period is locked: the Import buttons, the Import items of the File menu, the Days and Slots fields and Dates and Times. If you close the window during this time, the application asks whether to exit anyway. With the sample data a schedule is found in less than a second. If no schedule is found within 9 seconds, the search stops.
 
 The rules every schedule follows:
 
@@ -91,7 +93,9 @@ Open the **Results** tab and choose one of the four views. Rows are sorted by da
 | Classroom | A classroom | Course, Day, Slot |
 | Day | A day | Slot, Course |
 
-If you gave dates and start times, the Day and Slot columns show them; otherwise they show `Day 1`, `Slot 2` and so on.
+If you gave dates and start times, the Day and Slot columns show them and the Course view fills its Date/Time column, for example `Tue 12.01.2027 - 09:00`; days and slots without a value are shown as `Day 4`, `Slot 2` and so on.
+
+![Course view with dates and start times](images/results-course-dates.png)
 
 If there is no schedule yet, the views are disabled and the tab shows "No current schedule. Import data and generate one."
 
@@ -99,7 +103,7 @@ If there is no schedule yet, the views are disabled and the tab shows "No curren
 
 When registrations or classrooms change, correct the file and click **Re-import** in the Data tab. Changing a file, the number of days or slots, or the dates and times discards the current schedule, because it no longer matches the data. Generate a new schedule after the change.
 
-Everything is saved automatically. When you close and open the application again, your files, exam period and last schedule are still there.
+Everything is saved automatically. When you close and open the application again, your files, exam period (with its dates and start times) and last schedule are still there. The application then opens on the Results tab if a schedule was restored, on the Exam Period tab if the files are imported but there is no schedule, and on the Data tab otherwise.
 
 ## Help
 

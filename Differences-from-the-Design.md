@@ -1,0 +1,11 @@
+# Differences from the Design Document
+
+The application follows the Milestone 1 Requirements Document and the Milestone 2 Design Document. A few details of the design were changed during development; none of them changes a requirement. They are listed here so that the documents and the code can be compared.
+
+| Design Document | Application | Reason |
+|---|---|---|
+| Every tab and dialog is a JavaFX FXML view with its own screen controller (Section 5.8). | The screens are built in Java code instead of separate FXML files; only the main window uses FXML (`MainView.fxml`). | The menu bar, the tabs and the status bar were moved into `MainController` early in development, and the other screens followed the same approach. The layer rule is unchanged: the screens change data only through `ApplicationController`. |
+| The Data tab labels the rows "Classroom file (required)", "Course file (optional)" and so on, and has a "Consistency check" row (Figure 5.2). | The rows are named "Classroom File", "Attendance Lists File", "Course File" and "Student File", with a separate Type column (Required / Optional); the consistency status is shown as "Consistency:". | Same information, easier to read in a table. |
+| The Exam Period tab shows "Number of days", "Time slots per day" and a "Generate Schedule" button (Figure 5.3). | The fields are labelled "Days" and "Slots per day", and the button is "Generate". The Schedule menu item is still called "Generate Schedule". | Shorter labels; the behaviour is the same. |
+| The Schedule menu contains only Generate Schedule (Section 5.3). | The Schedule menu also has **Dates and Times...**, which opens the same dialog as the button on the Exam Period tab. | A second way to reach the dialog. It follows the same rules as the button: it is available only when Days and Slots are valid and is locked during generation. |
+| The Generation Outcome panel shows the message of the result (Section 5.4). | For a period that is too short, the panel also shows the reason found by the impossibility checks, for example "Std_ID_121 has 8 exams, but at most 6 fit into 3 days." | The reason was already part of the result (Section 4.5.4); showing it helps the user choose a longer period. |
