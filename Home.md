@@ -6,6 +6,10 @@ The application was developed by Team 4 (Section 2) for the SE302 Principles of 
 
 ![Main window](images/home-results.png)
 
+## Download
+
+**[Download the setup file (v1.0.0)](https://github.com/RegalVortex/CE302---Quiz-Scheduler/releases/tag/Release)** for Windows 10/11 (64-bit). Java is included. See [Installation](Installation) for the steps.
+
 ## Features
 
 - **Import four input files.** Classroom list with capacities, attendance lists, and the optional course and student lists. Every file is checked line by line, and all errors are listed with their line number.
@@ -35,6 +39,7 @@ The application was developed by Team 4 (Section 2) for the SE302 Principles of 
 
 ## Wiki pages
 
+- [Installation](Installation)
 - [Usage](Usage)
 - [Error Messages](Error-Messages)
 - [Differences from the Design Document](Differences-from-the-Design)
